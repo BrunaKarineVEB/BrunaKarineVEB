@@ -1,38 +1,48 @@
-## Bem vindas (os), Meu nome é Bruna Karine, atualmente analista de dados e BI.
+## Bruna Karine — Analista de Dados & BI | Logística
 
-Formada em logistica em 2021, Atualmente traçanco um crescimento em dados, cursando pós em analise de dados e I.A aplicada a dados na fnat, tenho as seguintes hards e soft skills:
+Analista com 7 anos de experiência em logística e dados, especializada em **Power BI**, **SQL** e **ETL**. Atuo na interseção entre operações e inteligência analítica — transformando dados de estoque, supply chain e vendas em dashboards e insights acionáveis.
 
+Certificada em **Lean Six Sigma Green Belt**. Cursando pós-graduação em Análise de Dados e IA Aplicada (FNAT, 2025–2027).
 
-| Categoria            | Skill / Tecnologia                                   | Nível / Observações                                                                 |
-|----------------------|------------------------------------------------------|-------------------------------------------------------------------------------------|
-| Metodologias         | Lean Six Sigma – Green Belt                          | Análise de processos, redução de desperdícios, melhoria contínua                     |
-| Estatística          | Estatística para Análise de Dados                    | Análise descritiva, correlação, medidas de tendência central e dispersão             |
-| Programação          | Python                                               | Pandas, NumPy, aplicações matemáticas, limpeza e tratamento de dados                 |
-| Banco de Dados       | SQL                                                  | Intermediário: análise de dados, automação, joins, subqueries, CTEs, DML              |
-| Análise de Dados     | Excel                                                | Avançado: PROCV/PROCX, macros, tabelas dinâmicas, análise exploratória                |
-| BI & Visualização    | Power BI                                             | Avançado: DAX, Power Query, Linguagem M, storytelling, consumo de APIs               |
-| Inteligência Artificial | Generative AI (GenAI)                             | Apoio à análise de dados, automação de tarefas e produtividade analítica             |
-| ERP                  | SAP MM (S/4HANA)                                     | Gestão de materiais, compras, estoque e processos logísticos                         |
-| Logística            | WMS                                                  | Operação e controle de armazém, estoque e movimentações                              |
-| Cloud                | AWS                                                  | Iniciante: fundamentos de cloud e serviços para dados                                |
-| Big Data / Analytics | Databricks                                           | Iniciante: ambiente analítico e processamento de dados                               |
-| Idiomas              | Inglês                                               | Nível B1 – leitura técnica e comunicação intermediária                                |
-| Versionamento        | Git / GitHub                                         | Controle de versão, organização de projetos e portfólio                              |
-| Low-Code             | Power Apps                                           | Desenvolvimento de aplicações para processos operacionais                            |
-| Automação            | Power Automate                                       | Automação de fluxos, integrações e processos corporativos                             |
+---
 
+### Resultados que entrego
 
-| Soft Skill                | Descrição                                                                                 |
-|---------------------------|-------------------------------------------------------------------------------------------|
-| Pensamento Analítico      | Resolução de problemas baseada em dados e análise crítica de cenários                     |
-| Trabalho Interdepartamental | Atuação integrada com PCP, Vendas, Planejamento e Operações                              |
-| Adaptabilidade            | Capacidade de lidar com mudanças rápidas em ambientes logísticos e fluxos de dados        |
-| Comunicação de Dados      | Transformação de dados complexos em insights claros para níveis estratégicos e operacionais |
-| Entendimento de Negócio   | Visão sistêmica de processos, indicadores e impacto das decisões no resultado             |
-| Comunicação Ativa         | Escuta ativa, alinhamento com stakeholders e clareza na troca de informações              |
-| Storytelling              | Construção de narrativas orientadas a dados para suporte à tomada de decisão              |
+- **+53% de melhoria em OTIF** e 98% de eficiência in-full (M.Dias Branco)
+- **100% de diárias reduzidas no período de um ano
+- **+200% de eficiência operacional** projetada com automação de processos (BrasilCenter)
+- Modelagem de dashboards do zero: ETL → modelagem estrela → DAX → visualização
 
-## *Você pode me encontrar em:*
-<a href="https://www.linkedin.com/in/brunakarine/">
-  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)"/>
-</a>
+---
+
+### Stack principal
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat&logo=microsoft&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Ferramentas complementares:** SAP MM · WMS · Power Query (M) · Power Apps · Power Automate · AWS (fundamentos)
+
+---
+
+### Projeto em destaque
+
+#### [Análise de Saúde de Estoque — Período de Alta Demanda](https://github.com/BrunaKarineVEB/Portifolio_logistico_ETL_BI)
+Dashboard analítico de estoque nacional cobrindo set–jan, com ETL completo, modelagem estrela, curva ABC e análise de giro. Tudo autoral — bases, ETL, medidas DAX e dashboard.
+
+`Power BI` `DAX` `Power Query` `Excel` `SQL`
+
+---
+
+### Formação
+
+- Pós-graduação em Análise de Dados e IA Aplicada — FNAT (2025–2027)
+- Tecnóloga em Logística — 2021
+- Green Belt Lean Six Sigma
+
+---
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-brunakarine-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/brunakarine/)
